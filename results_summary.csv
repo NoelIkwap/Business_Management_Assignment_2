@@ -1,0 +1,9 @@
+Question,Method,Key statistics,p-value,Decision / conclusion
+Q1,Descriptive statistics (amount spent),"Mean = 70.0, median = 67.5, SD = 24.87, skew = 0.30, kurtosis = -0.56",n/a,"Roughly symmetric, mild right skew"
+Q2A,Chi-square: gender vs payment method,chi2(2) = 0.202,0.904,Fail to reject H0: no association
+Q2B,Pearson correlation: advertising vs sales,"r = 0.9969, t(8) = 35.75",4.10e-10,Reject H0: very strong positive correlation
+Q3,Independent-samples t-test: trained vs untrained,"t(18) = 10.08, diff = 16.4",7.89e-09,Reject H0: trained sell more
+Q4,Paired t-test: before vs after training,"t(9) = -14.89, mean diff = -6.2",1.20e-07,Reject H0: scores improved
+Q5,One-way ANOVA + Tukey HSD,"F(2, 27) = 252.2, eta2 = 0.949",3.38e-18,"Reject H0: C > B > A, all pairs differ"
+Q6,Multiple linear regression,"R2 = 0.997, F = 1419",1.63e-14,All 3 predictors significant; VIF high for advertising and visits
+Q7,Logistic regression (Firth),"LR chi2(3) = 18.09, OR income = 0.020",0.0004,Income significant (protective); loan and previous default not

@@ -1,0 +1,21 @@
+Customer,Gender,Payment method,Customer type,Amount spent (UGX '000)
+1,Female,Cash,New,45
+2,Male,Mobile Money,Regular,65
+3,Female,Card,Regular,80
+4,Male,Cash,New,35
+5,Female,Mobile Money,Regular,90
+6,Male,Card,New,55
+7,Female,Cash,Regular,70
+8,Male,Mobile Money,Regular,100
+9,Female,Card,New,60
+10,Male,Cash,Regular,50
+11,Female,Mobile Money,New,75
+12,Male,Card,Regular,85
+13,Female,Cash,Regular,40
+14,Male,Mobile Money,New,95
+15,Female,Card,Regular,110
+16,Male,Cash,New,30
+17,Female,Mobile Money,Regular,65
+18,Male,Card,Regular,120
+19,Female,Cash,New,55
+20,Male,Mobile Money,Regular,75
